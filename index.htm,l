@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Website</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f0f4f8;
+            color: #222;
+        }
+
+        header {
+            background: #173b65;
+            color: white;
+            text-align: center;
+            padding: 35px;
+        }
+
+        nav {
+            background: #102c4a;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+        }
+
+        section {
+            background: white;
+            margin: 20px auto;
+            padding: 25px;
+            max-width: 800px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #173b65;
+        }
+
+        footer {
+            background: #173b65;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Welcome to My Personal Website</h1>
+    <p>Hello! I am [Your Name]</p>
+    <p>Student | Learner | Technology Enthusiast</p>
+</header>
+
+<nav>
+    <a href="#about">About Me</a>
+    <a href="#education">Education</a>
+    <a href="#hobbies">Hobbies</a>
+    <a href="#activities">Social Activities</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>My name is [Your Name]. I am an engineering student.</p>
+    <p>I am interested in technology, computers and learning
+    new skills. I believe in hard work and continuous learning.</p>
+</section>
+
+<section id="education">
+    <h2>Educational Details</h2>
+    <ul>
+        <li>Course: Bachelor of Engineering</li>
+        <li>Branch: Electronics and Communication Engineering</li>
+        <li>College: [Your College Name]</li>
+        <li>University: Visvesvaraya Technological University</li>
+    </ul>
+</section>
+
+<section id="hobbies">
+    <h2>My Hobbies and Interests</h2>
+    <ul>
+        <li>Learning computer programming</li>
+        <li>Listening to music</li>
+        <li>Playing sports</li>
+        <li>Reading books</li>
+        <li>Exploring new technology</li>
+    </ul>
+</section>
+
+<section id="activities">
+    <h2>My Social Activities</h2>
+    <ul>
+        <li>Participating in college activities</li>
+        <li>Taking part in sports events</li>
+        <li>Helping classmates with studies</li>
+        <li>Participating in cultural programmes</li>
+        <li>Taking part in environmental awareness activities</li>
+    </ul>
+</section>
+
+<section id="contact">
+    <h2>Contact and Social Links</h2>
+    <p>Email: [Your public contact email, if appropriate]</p>
+    <p>GitHub: [Your GitHub profile link]</p>
+</section>
+
+<footer>
+    <p>© 2026 My Personal Website</p>
+    <p>Thank you for visiting my website!</p>
+</footer>
+
+</body>
+</html>
